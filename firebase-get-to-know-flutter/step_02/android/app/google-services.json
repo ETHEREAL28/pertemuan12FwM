@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "680092019858",
+    "project_id": "pertemuan-12-c8dc0",
+    "storage_bucket": "pertemuan-12-c8dc0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:680092019858:android:db9288973495be3e8cca4b",
+        "android_client_info": {
+          "package_name": "com.example.gtk_flutter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAqcA2FidicccY2CubtaJLyHsRJ9WzYg_0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
